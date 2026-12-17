@@ -1,0 +1,34 @@
+{
+  "term_name": "Spring 2027",
+  "term_code": null,
+  "courses": [
+    {
+      "subject": "ECE",
+      "number": "20001",
+      "sections": {
+        "25": "Section"
+      }
+    },
+    {
+      "subject": "PHYS",
+      "number": "27200",
+      "sections": {
+        "141": "Recitation",
+        "146": "Recitation",
+        "150": "Recitation",
+        "154": "Recitation",
+        "158": "Recitation",
+        "167": "Recitation",
+        "168": "Recitation",
+        "113": "Lab",
+        "114": "Lab",
+        "116": "Lab",
+        "119": "Lab",
+        "124": "Lab",
+        "125": "Lab",
+        "163": "Lab",
+        "173": "Lab"
+      }
+    }
+  ]
+}
