@@ -6,6 +6,7 @@
       "subject": "ECE",
       "number": "20001",
       "sections": {
+        "23": "Test",
         "25": "Section"
       }
     },
